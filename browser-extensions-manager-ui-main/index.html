@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-container">
+      <img class="logo" src="./assets/images/logo.svg" alt="Browser Extensions Manager Logo">
+    </div>
+
+    <button class="theme-btn focus"><img src="./assets/images/icon-sun.svg" alt="Toggle Theme"></button>
+
+  </header>
+
+  <main>
+    <div class="main-container-header">
+      <h1 class="head-text">Extensions List</h1>
+      <div class="filter-options">
+        <button class="filter-btn focus all-btn">All</button>
+        <button class="filter-btn focus active-btn">Active</button>
+        <button class="filter-btn focus inactive-btn">Inactive</button>
+      </div>
+    </div>
+
+    <div class="extension-list">
+      <!-- Extension items will go here -->
+
+      <!-- CARD 1 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-devlens.svg" alt="DevLens Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">DevLens</h2>
+            <p class="extension-description">Quickly inspect page layouts and visualize element boundaries.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-style-spy.svg" alt="Style Spy Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Style Spy</h2>
+            <p class="extension-description">Easily inspect and debug CSS styles in your browser.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-speed-boost.svg" alt="Speed Boost Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Speed Boost</h2>
+            <p class="extension-description">Accelerate your browsing experience with our powerful optimization tools.
+            </p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-json-wizard.svg" alt="JSON Wizard Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">JSON Wizard</h2>
+            <p class="extension-description">Simplify JSON data manipulation with our intuitive tools.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-tab-master-pro.svg" alt="Tab Master Pro Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Tab Master Pro</h2>
+            <p class="extension-description">Take control of your browser tabs with our powerful management tools.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-viewport-buddy.svg" alt="Viewport Buddy Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Viewport Buddy</h2>
+            <p class="extension-description">Easily test your designs across different screen sizes.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-markup-notes.svg" alt="Markup Notes Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Markup Notes</h2>
+            <p class="extension-description">Annotate and collaborate on your HTML markup with ease.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-grid-guides.svg" alt="Grid Guides Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Grid Guides</h2>
+            <p class="extension-description">Easily create and manage grid guides for your designs.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CARD 9 -->
+      <div class="card focus">
+
+        <div class="card-container">
+          <img class="extension-icon" src="./assets/images/logo-palette-picker.svg" alt="Palette Picker Icon">
+
+          <div class="card-content">
+            <h2 class="extension-name">Palette Picker</h2>
+            <p class="extension-description">Easily select and manage color palettes for your designs.</p>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <div class="toggle-btn">
+            <div class="circle"></div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+</body>
+<script>
+
+  // THEME TOGGLE
+  const themeBtn = document.querySelector(".theme-btn");
+  const themeIcon = themeBtn.querySelector("img");
+
+  themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+      themeIcon.src = "./assets/images/icon-moon.svg";
+      themeIcon.alt = "Dark Mode";
+    } else {
+      themeIcon.src = "./assets/images/icon-sun.svg";
+      themeIcon.alt = "Light Mode";
+    }
+  });
+
+
+  // FILTER BUTTONS active state
+  const filterButtons = document.querySelectorAll(".filter-btn");
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+
+      // Remove highlight from all buttons
+      filterButtons.forEach(btn => {
+        btn.classList.remove("active-filter");
+      });
+
+      // Highlight the clicked button
+      button.classList.add("active-filter");
+
+    });
+  });
+
+
+  // CARD FILTERING
+  const allBtn = document.querySelector(".all-btn");
+  const activeBtn = document.querySelector(".active-btn");
+  const inactiveBtn = document.querySelector(".inactive-btn");
+
+  // FILTER BUTTONS
+  allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".card").forEach(card => {
+      card.style.display = "flex";
+    });
+  });
+
+  activeBtn.addEventListener("click", () => {
+    document.querySelectorAll(".card").forEach(card => {
+      if (card.classList.contains("active")) {
+        card.style.display = "flex";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+
+  inactiveBtn.addEventListener("click", () => {
+    document.querySelectorAll(".card").forEach(card => {
+      if (card.classList.contains("inactive")) {
+        card.style.display = "flex";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+
+  // TOGGLE FUNCTIONALITY
+  const toggles = document.querySelectorAll(".toggle-btn");
+
+  toggles.forEach(toggle => {
+
+    toggle.classList.add("active");
+
+    const card = toggle.closest(".card");
+    card.classList.add("active");
+    card.classList.remove("inactive");
+
+    toggle.addEventListener("click", () => {
+
+      toggle.classList.toggle("active");
+
+      if (toggle.classList.contains("active")) {
+        card.classList.add("active");
+        card.classList.remove("inactive");
+      } else {
+        card.classList.remove("active");
+        card.classList.add("inactive");
+      }
+    });
+  });
+
+  // REMOVE CARD FUNCTIONALITY
+  const removeButtons = document.querySelectorAll(".remove-btn");
+
+  removeButtons.forEach(button => {
+    button.addEventListener("click", (e) => {
+      const card = e.target.closest(".card");
+
+      if (card) {
+        card.remove();
+      }
+    });
+  });
+</script>
+
+</html>
